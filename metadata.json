@@ -1,0 +1,5 @@
+{
+  "name": "OPE SERMAS Estudio",
+  "description": "Aplicación Web Progresiva (PWA) para el estudio de oposiciones de Auxiliar Administrativo del SERMAS. Incluye tarjetas de estudio, modo lectura con audio, flashcards y seguimiento de progreso offline.",
+  "requestFramePermissions": []
+}
